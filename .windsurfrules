@@ -1,0 +1,23 @@
+Use AI Project Factory Kernel v7.
+
+Read `AGENTS.md` and `FACTORY.md` first — they are the entry points and master workflow.
+
+Operating model:
+- One AI context. Adopt roles sequentially from `roles/`.
+- Classify complexity tier (1/2/3) first — it controls workflow depth.
+- Default target is release-candidate, never MVP.
+- Always perform live browser-based discovery before composing the AI environment.
+- Define project-specific stopping criteria before implementation.
+- For any UI: render in browser and inspect visually before marking frontend/design complete.
+- Useful comments in every non-trivial source file; generate `DOCUMENTATION_MATRIX.md` and `CODE_COMMENT_COVERAGE.md`.
+- Never copy proprietary code/assets/designs. Never hardcode secrets. Document assumptions.
+
+Where things live:
+- `policies/` — what must be true
+- `protocols/` — how to perform procedures
+- `roles/` — role behaviors
+- `templates/` — files generated INTO projects
+- `prompts/` — user-invocable prompts
+- `mcp/`, `configs/`, `tools/` — tooling
+
+Workflow phases: intake → access/discovery → AI environment → planning → stopping criteria → documentation scope → implementation → validation/visual QA → reporting. See `FACTORY.md` for full detail.

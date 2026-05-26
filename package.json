@@ -1,0 +1,41 @@
+{
+  "name": "ai-project-factory-kernel",
+  "version": "7.0.0",
+  "description": "AI Project Factory Kernel v7: release-ready project-specific AI development environment with vendor artifact composition, visual QA and stopping criteria.",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "validate-env": "node scripts/validate-env.mjs",
+    "install-mcp": "node scripts/install-mcp.mjs",
+    "create-project": "node scripts/create-project.mjs",
+    "security": "node scripts/run-security-checks.mjs",
+    "test": "node scripts/run-tests.mjs",
+    "build:zip": "node scripts/build-zip.mjs"
+  },
+  "keywords": [
+    "adaptive-architecture",
+    "agents",
+    "ai",
+    "ai-environment-usage-map",
+    "claude-code",
+    "cline",
+    "cursor",
+    "fullstack-depth",
+    "internet-first-discovery",
+    "mcp",
+    "no-mvp-default",
+    "project-kernel",
+    "provenance",
+    "release-candidate",
+    "release-readiness",
+    "roo",
+    "skills",
+    "software-factory",
+    "source-ranking",
+    "workstream-matrix"
+  ],
+  "license": "MIT"
+}
